@@ -2,7 +2,7 @@
   "mdrk-wsj-001": {
     "label": "WSJ Mandarake",
     "url": "https://order.mandarake.co.jp/order/listPage/list?page=1&keyword=weekly%20shonen%20jump&lang=en",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [
       {
         "id": "321bd383dcb241dc",
@@ -82,7 +82,7 @@
         "price": "6,000 yen",
         "image": "https://img.mandarake.co.jp/webshopimg/01/00/002/0100018002/s_010001800253.jpg",
         "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1357959680&ref=list&keyword=weekly%20shonen%20jump&lang=en",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "6e1944ffd4f67a60",
@@ -90,7 +90,7 @@
         "price": "5,000 yen",
         "image": "https://img.mandarake.co.jp/webshopimg/01/00/709/0100184709/s_010018470996.jpg",
         "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1357963866&ref=list&keyword=weekly%20shonen%20jump&lang=en",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "3eb85c1cbb038deb",
@@ -98,7 +98,7 @@
         "price": "2,300 yen",
         "image": "https://img.mandarake.co.jp/webshopimg/01/30/945/0130213945/s_013021394517.jpg",
         "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1357963580&ref=list&keyword=weekly%20shonen%20jump&lang=en",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "80b6b958c1d77715",
@@ -389,20 +389,92 @@
         "isNew": false
       }
     ],
-    "newCount": 2,
+    "newCount": 0,
     "error": false
   },
   "mt-mrctgd811nm0": {
     "label": "WSJ Rakuten",
     "url": "https://fril.jp/s?query=%E9%80%B1%E5%88%8A%E5%B0%91%E5%B9%B4%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [
       {
-        "id": "9c16e7a9ac93809f",
-        "title": "週刊少年ジャンプ 懸賞品 カード 使用済 残高なし",
+        "id": "80ec681dbb1f926a",
+        "title": "あかね噺 柏家禄郎 週刊少年ジャンプ55周年コレクションシート",
         "price": "1100円",
-        "image": "https://img.fril.jp/img/872352037/m/3035869426.jpg?1797578002",
-        "url": "https://item.fril.jp/47edf9fcc6cd268500c3cdb0cda6f94f",
+        "image": "https://img.fril.jp/img/872762643/m/3038452814.jpg?1797680876",
+        "url": "https://item.fril.jp/8529d536d07f1718445ee357bccbb0ff",
+        "isNew": true
+      },
+      {
+        "id": "d5b6338aca085c8f",
+        "title": "逃げ上手の若君 足利尊氏 週刊少年ジャンプ55周年コレクションシート",
+        "price": "1100円",
+        "image": "https://img.fril.jp/img/872762329/m/3038450924.jpg?1797680791",
+        "url": "https://item.fril.jp/0d7e2fedac6868a8c02b9396b63bb5e9",
+        "isNew": true
+      },
+      {
+        "id": "9e6aa0c81472c8d0",
+        "title": "ONE PIECE サンジ 週刊少年ジャンプ55周年コレクションシート",
+        "price": "5555円",
+        "image": "https://img.fril.jp/img/872758723/m/3038426528.jpg?1797679896",
+        "url": "https://item.fril.jp/32fc8eb92f6827664502810ca2915661",
+        "isNew": true
+      },
+      {
+        "id": "28ebf9b0550b81cf",
+        "title": "マッシュル カード 2枚セット 週刊少年ジャンプ55周年コレクションシート",
+        "price": "2500円",
+        "image": "https://img.fril.jp/img/872757708/m/3038422024.jpg?1797679694",
+        "url": "https://item.fril.jp/08b71f37da03385bd91d56593901de76",
+        "isNew": true
+      },
+      {
+        "id": "a3b26ddd41cf15c2",
+        "title": "アンデッドアンラック 週刊少年ジャンプ55周年 コレクションシート",
+        "price": "1100円",
+        "image": "https://img.fril.jp/img/872759567/m/3038431893.jpg?1797680084",
+        "url": "https://item.fril.jp/bba6ebf21354760de68b015ce9e99561",
+        "isNew": true
+      },
+      {
+        "id": "946ad3189c196b1d",
+        "title": "HUNTER×HUNTER キルア 週刊少年ジャンプ55周年コレクションシート",
+        "price": "6899円",
+        "image": "https://img.fril.jp/img/872759960/m/3038434721.jpg?1797680182",
+        "url": "https://item.fril.jp/f5017466cb13a3b0b89205cedf2b20ae",
+        "isNew": true
+      },
+      {
+        "id": "baf393014dd690f9",
+        "title": "アオのハコ 週刊少年ジャンプ55周年 コレクションシート2枚セット",
+        "price": "1500円",
+        "image": "https://img.fril.jp/img/872759152/m/3038429420.jpg?1797679997",
+        "url": "https://item.fril.jp/d48850df23830319c15dedb55ae5dc7d",
+        "isNew": true
+      },
+      {
+        "id": "953debb0d23c81b7",
+        "title": "呪術廻戦 伏黒恵 週刊少年ジャンプ55周年記念コレクションシート",
+        "price": "2500円",
+        "image": "https://img.fril.jp/img/872758376/m/3038424444.jpg?1797679808",
+        "url": "https://item.fril.jp/063f801f948f5c1d1953c7f3541264f5",
+        "isNew": true
+      },
+      {
+        "id": "3f38208e7e4e865d",
+        "title": "僕のヒーローアカデミア 麗日お茶子 週刊少年ジャンプ55周年コレクションシート",
+        "price": "1100円",
+        "image": "https://img.fril.jp/img/872755953/m/3038454355.jpg?1797679235",
+        "url": "https://item.fril.jp/8249f3feeca6c7fea79a8c55e9296d8f",
+        "isNew": true
+      },
+      {
+        "id": "6b3da075c5329d25",
+        "title": "【希少・ONE PIECE初期表紙号】週刊少年ジャンプ 1998年17号",
+        "price": "18000円",
+        "image": "https://img.fril.jp/img/834414749/m/2874358513.jpg?1780219362",
+        "url": "https://item.fril.jp/d3004c9f9e5004f8afd5a52066e72fb6",
         "isNew": true
       },
       {
@@ -414,75 +486,99 @@
         "isNew": true
       },
       {
-        "id": "ba93048add1f6c7d",
-        "title": "希少・レア★週刊少年ジャンプ B6サイズ ミニ下敷き ＆ 2010年 週刊少年ジャンプ 21・22合併号 特別綴じ込み付録 オールキャラ大集合 プレミアムリゾートランンドJCカバー!! セット まとめ売り 【P7747-008】110",
-        "price": "2000円",
-        "image": "https://img.fril.jp/img/872673682/m/3037858789.JPG?1797658968",
-        "url": "https://item.fril.jp/b2612eb9e9efcba59ff15cdef940109c",
-        "isNew": true
+        "id": "07f3444e5923f38b",
+        "title": "【希少・新連載号】週刊少年ジャンプ 1985年13号 シティーハンター 北条司 当時物 昭和ジャンプ",
+        "price": "53000円",
+        "image": "https://img.fril.jp/img/871901220/m/3033089423.jpg?1797490051",
+        "url": "https://item.fril.jp/7cf9e01fbc26d62e0c41b6341502a107",
+        "isNew": false
       },
       {
         "id": "25f1ba4a4a2767ed",
         "title": "◆週刊少年ジャンプ1991年29号◆ジョジョの奇妙な冒険",
         "price": "4800円",
-        "image": "https://img.fril.jp/img/872664583/m/3037801943.jpg?1797655981",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
         "url": "https://item.fril.jp/1dc78398203e321d5dd3d24ef373558b",
         "isNew": true
       },
       {
-        "id": "47076c1e57b9fd93",
-        "title": "週刊少年ジャンプ 1997年50号 ワンピース 表紙 巻頭カラー T0114",
-        "price": "33700円",
-        "image": "https://img.fril.jp/img/865594056/m/3005094162.jpg?1795029533",
-        "url": "https://item.fril.jp/86a0068cc31167b618214d00b31f4333",
+        "id": "ebcda1f05bb4b41b",
+        "title": "【希少・連載200回記念】週刊少年ジャンプ 1984年1・2号 Dr.スランプ アラレちゃん 鳥山明 表紙 巻頭カラー 当時物",
+        "price": "22500円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/d88ea280753a2f9927550032464b6635",
         "isNew": false
+      },
+      {
+        "id": "fc9d346ca811ad2a",
+        "title": "【新品未読品】週刊少年ジャンプ2022年42号ONE PIECE表紙『太陽の神 ニカ』",
+        "price": "58000円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/e9e48832c3dbf82ee41c7308d9196477",
+        "isNew": false
+      },
+      {
+        "id": "756641dc13189325",
+        "title": "週刊 少年ジャンプ 2025年 8/25号 [雑誌]",
+        "price": "4800円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/10aabf89b091039330decb25d222a7ae",
+        "isNew": false
+      },
+      {
+        "id": "b75dad8121c0af47",
+        "title": "週刊 少年ジャンプ 2022年 5/23号 [雑誌]",
+        "price": "500円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/9f6ccc51f422faf2197d0120e0f1c9ae",
+        "isNew": true
+      },
+      {
+        "id": "f25a56b84d6725e5",
+        "title": "週刊 少年ジャンプ 2025年 1/8号 [雑誌]",
+        "price": "500円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/736d9b0efddd88691d3718b7e923e6ef",
+        "isNew": true
       },
       {
         "id": "c76559d291827965",
         "title": "週刊少年ジャンプ 1988年32号 創刊20周年 井上雄彦　スラムダンク読切",
         "price": "7230円",
-        "image": "https://img.fril.jp/img/841784876/m/2902141088.jpg?1789776479",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
         "url": "https://item.fril.jp/b096af6db7a01bd5a1f155b357922774",
         "isNew": false
       },
       {
-        "id": "1f1596306ba983fb",
-        "title": "集英社週刊少年ジャンプアニメイトフェア特典Dグレアレン神田トレーディングカード",
-        "price": "372円",
-        "image": "https://img.fril.jp/img/872636368/m/3037596873.jpg?1797649501",
-        "url": "https://item.fril.jp/a7b0bf1d0897049dbaa0b345109964e2",
+        "id": "5e7f3a0a95060206",
+        "title": "週刊 少年ジャンプ 2024年 6/3号 [雑誌]",
+        "price": "500円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/896ade77de4f1c32885ec2a254da02d0",
         "isNew": true
       },
       {
-        "id": "4b68a9fd502d6cd2",
-        "title": "週刊少年ジャンプ 2026年 1号〜53号 まとめ売り",
-        "price": "9500円",
-        "image": "https://img.fril.jp/img/872476800/m/3036684552.jpg?1797603424",
-        "url": "https://item.fril.jp/b3f3685f28d86bd4b79e6b2524a9f39f",
-        "isNew": true
-      },
-      {
-        "id": "147c0d15b8a7d040",
-        "title": "週刊少年ジャンプ 2026年 1号〜53号 まとめ売り",
-        "price": "9500円",
-        "image": "https://img.fril.jp/img/872476648/m/3036682637.jpg?1797603337",
-        "url": "https://item.fril.jp/aba85fb30f566d77431ab706f679d393",
+        "id": "f5df4455a46242e2",
+        "title": "週刊 少年ジャンプ 2024年 12/2号 [雑誌]",
+        "price": "500円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/4113b33f8b88ec06fd72704cc892aef6",
         "isNew": true
       },
       {
         "id": "87b375d4a62eff73",
         "title": "​週刊少年ジャンプ 1979年 52号 コブラ新連載 W.S.Jump No.5",
         "price": "24800円",
-        "image": "https://img.fril.jp/img/842961075/m/2906844856.jpg?1784436661",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
         "url": "https://item.fril.jp/8c192aac687f2464a8240b430ac9c3f8",
         "isNew": false
       },
       {
-        "id": "deca24afb91d94dc",
-        "title": "週刊少年ジャンプ2014年32号",
-        "price": "30000円",
-        "image": "https://img.fril.jp/img/872481811/m/3036714641.jpg?1797604755",
-        "url": "https://item.fril.jp/cfad91408b529553af6d177afcca672e",
+        "id": "ba93048add1f6c7d",
+        "title": "希少・レア★週刊少年ジャンプ B6サイズ ミニ下敷き ＆ 2010年 週刊少年ジャンプ 21・22合併号 特別綴じ込み付録 オールキャラ大集合 プレミアムリゾートランンドJCカバー!! セット まとめ売り 【P7747-008】110",
+        "price": "2000円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/b2612eb9e9efcba59ff15cdef940109c",
         "isNew": true
       },
       {
@@ -502,14 +598,6 @@
         "isNew": false
       },
       {
-        "id": "3e843d9c6b207103",
-        "title": "S.H.Figuarts(フィギュアーツ) 両津勘吉(りょうつかんきち) JUMP 50th ANNIVERSARY EDITION 〜III〜 こちら葛飾区亀有公園前派出所 完成品 可動フィギュア 週刊少年ジャンプ展 VOL.3&魂ウェブ商店限定 バンダイ",
-        "price": "20624円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/2f5fd41fd42d4cd6c861b1e42a258475",
-        "isNew": true
-      },
-      {
         "id": "8425cf80b984660e",
         "title": "​希少 週刊少年ジャンプ 1993年9号 孫悟飯　超サイヤ人2覚醒　ドラゴンボール",
         "price": "17290円",
@@ -524,6 +612,38 @@
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
         "url": "https://item.fril.jp/ec7d39b6a795eec076f73148e481cd49",
         "isNew": false
+      },
+      {
+        "id": "18eb6d0449f0b0c1",
+        "title": "週刊少年ジャンプ 1998年 6号　ワンピース ガイモン初登場回　ワンピースカードダス　ワンピースキャラクターカード　Jump",
+        "price": "429400円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/5d75c8f3ab99184b5c99e27992b6543e",
+        "isNew": false
+      },
+      {
+        "id": "1ed7d1bf0493e0c1",
+        "title": "週刊 少年ジャンプ 2023年 1/15号 [雑誌]",
+        "price": "500円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/5304a10f46c4b81d8ffce002e90c2f34",
+        "isNew": true
+      },
+      {
+        "id": "b192c45981cbd4e6",
+        "title": "週刊 少年ジャンプ 2023年 1/1号 [雑誌]",
+        "price": "500円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/9743ac91e74a4259a608638d9a5fd016",
+        "isNew": true
+      },
+      {
+        "id": "f33a07c4c6b4c7a8",
+        "title": "週刊 少年ジャンプ 2025年 1/15号 [雑誌]",
+        "price": "500円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/a5d4158d5cf06d843c7e607a6e8d0f49",
+        "isNew": true
       },
       {
         "id": "26c07296cea6aafb",
@@ -542,27 +662,11 @@
         "isNew": true
       },
       {
-        "id": "18eb6d0449f0b0c1",
-        "title": "週刊少年ジャンプ 1998年 6号　ワンピース ガイモン初登場回　ワンピースカードダス　ワンピースキャラクターカード　Jump",
-        "price": "429400円",
+        "id": "1f1596306ba983fb",
+        "title": "集英社週刊少年ジャンプアニメイトフェア特典Dグレアレン神田トレーディングカード",
+        "price": "372円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/5d75c8f3ab99184b5c99e27992b6543e",
-        "isNew": false
-      },
-      {
-        "id": "763ffcf71dc2d6f2",
-        "title": "週刊少年ジャンプ 1979年 8月27日号 No.35 リングにかけろ 150025",
-        "price": "2500円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/8b696779414b4cbb98c6e8663b36951f",
-        "isNew": true
-      },
-      {
-        "id": "fd5c675aed4dca84",
-        "title": "週刊少年ジャンプ 1983年 9月12日号 No.39 キン肉マン 150038",
-        "price": "3000円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/ea4cec8ad9099380f0f287e501053702",
+        "url": "https://item.fril.jp/a7b0bf1d0897049dbaa0b345109964e2",
         "isNew": true
       },
       {
@@ -574,6 +678,14 @@
         "isNew": false
       },
       {
+        "id": "87c9f6fac46aa1d7",
+        "title": "【超希少・美品】週刊少年ジャンプ 1994年19号 るろうに剣心 新連載号 和月伸宏 当時物",
+        "price": "245000円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/7331d6f5ebb64b3f8145bc6f6ecf7d02",
+        "isNew": false
+      },
+      {
         "id": "43d1ace80516c149",
         "title": "週刊少年ジャンプ 1969年 27号 男なら勝利の歌を 中沢啓治 永井豪 Weekly Shonen Jump 1969 No27",
         "price": "15010円",
@@ -582,19 +694,11 @@
         "isNew": false
       },
       {
-        "id": "32935be8ab4614de",
-        "title": "【未読品】週刊少年ジャンプ 2026年　33号 ワンピースカード付 肉ルフィ",
-        "price": "1500円",
+        "id": "ca309e09fdacece2",
+        "title": "【希少・シュリンク付き】週刊少年ジャンプ 2012年12号 ハイキュー!! 新連載号 古舘春一 当時物",
+        "price": "78000円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/e2ec0978b7c7abf672019447bb50d93d",
-        "isNew": false
-      },
-      {
-        "id": "7cdbadb3f3e31ee6",
-        "title": "【希少・新連載号・付録未開封】週刊少年ジャンプ 1989年45号 ダイの大冒険 当時物 昭和ジャンプ 美品",
-        "price": "64800円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/192d8fc5606a59c8180cdd2ea0ea4440",
+        "url": "https://item.fril.jp/bf4640aa620596ea613c59d999c4da47",
         "isNew": false
       },
       {
@@ -606,110 +710,62 @@
         "isNew": false
       },
       {
-        "id": "4981c818f584cf04",
-        "title": "呪術廻戦 週刊少年ジャンプ 付録セット",
-        "price": "750円",
+        "id": "b696c0791453a62a",
+        "title": "【希少・新連載号】週刊少年ジャンプ 1997年19号 桂正和 I\"s アイズ 当時物",
+        "price": "27500円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/3591c9ab274034dd688ce81e079fac96",
-        "isNew": true
-      },
-      {
-        "id": "68f80359764a6d3c",
-        "title": "【未開封】週刊少年ジャンプ 原稿コピー 複製原画∶諸星大二郎「諸星大二郎自選短編集Ⅰ / 生命の木」",
-        "price": "11111円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/3c4a460df4b646591eeb9f93398d26d7",
-        "isNew": false
-      },
-      {
-        "id": "0e9e7ede6c01dc66",
-        "title": "アオのハコ 最終話まるごとデジタル原稿プリントmini 週刊少年ジャンプ",
-        "price": "4800円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/92090326f1ac1f57767dca6d6cd5a3b2",
-        "isNew": true
-      },
-      {
-        "id": "13619d00acda1c89",
-        "title": "ワンピースカード ルフィ P-033 週刊少年ジャンプ付録 2023年1月7日発売 プロモ",
-        "price": "5000円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/5573c9c9696eaedff39688081ec9c9ea",
-        "isNew": true
-      },
-      {
-        "id": "9dfdf93f3bf9f647",
-        "title": "希少・レア★創刊50周年記念 週刊少年ジャンプ展 VOL.2グッズ ジョジョの奇妙な冒険 第三部 スターダストクルセイダース コレクションチャーム DIO(ディオ） ザ・ワールド キーホルダー 未開封品 【P7299-008】110",
-        "price": "4000円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/22438794a45f1e278c757cf0156c4d15",
-        "isNew": true
-      },
-      {
-        "id": "0df3af3c6b7bef3f",
-        "title": "〈タグ付き〉ワンピース スーパーDX チョッパー ぬいぐるみ ～週刊少年ジャンプ40周年ver.～【P0820-008】103",
-        "price": "1500円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/257706f3ff1468b0b87fbd717e1306c9",
-        "isNew": true
-      },
-      {
-        "id": "9ff2138393cbd803",
-        "title": "週刊 少年ジャンプ 2020年 8/3・8/10合併特大号 [雑誌]",
-        "price": "1000円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/07b7f968a89c6449e6328392be79a836",
-        "isNew": false
-      },
-      {
-        "id": "de5cb59da6c7d111",
-        "title": "週刊少年ジャンプ　2001年 35号　遊戯王カード未開封『アマゾネスの鎖使い』付き",
-        "price": "11111円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/09e5602f021a3b4ec944e34bc586408b",
-        "isNew": false
-      },
-      {
-        "id": "059f786c9a816fab",
-        "title": "週刊少年ジャンプ 1998年 24号 ハンターハンター初期表紙 遊戯王Weekly Shonen Jump 1998 No.24",
-        "price": "11300円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/0b9fd4e482d3030b0f1f863161d877ef",
-        "isNew": false
-      },
-      {
-        "id": "f39c59e45512223b",
-        "title": "週刊少年ジャンプ40周年 クールショットコレクション ルフィ 孫悟空",
-        "price": "58000円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/1288ca1a1868101c0b1101c2b8ee359b",
-        "isNew": true
-      },
-      {
-        "id": "b8abc90bf48fe2bc",
-        "title": "週刊少年ジャンプ2013 11号ワールドトリガー新連載号",
-        "price": "3500円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/f3408793fab1e03636f3c7cca842058d",
-        "isNew": false
-      },
-      {
-        "id": "da6d9920c1dc84ac",
-        "title": "週刊少年ジャンプ 2015年 22・23合併号",
-        "price": "2800円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/b2c9cfdd46766071142701b3cf18210b",
+        "url": "https://item.fril.jp/120fa2513f6d42a450e7fdf9d408c664",
         "isNew": false
       }
     ],
-    "newCount": 6,
+    "newCount": 17,
     "error": false
   },
   "mt-mrct047xjftr": {
     "label": "WSJ Mercari 1",
     "url": "https://jp.mercari.com/search?keyword=weekly%20shonen%20jump&status=on_sale&sort=created_time&order=desc",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [
+      {
+        "id": "dadb575d1c935858",
+        "title": "【美品】週刊少年ジャンプ 1998年 14号 HUNTER×HUNTER 新連載",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m63525228231_1.jpg?1796979135",
+        "url": "https://jp.mercari.com/item/m63525228231",
+        "isNew": false
+      },
+      {
+        "id": "8aef9a8c41729abc",
+        "title": "LECAFIG ONE PIECE 剣闘士ルーシー ワンピースカードゲーム ルーシー リーダーパラレル OP11-022 フィギュア付き 新品未開封",
+        "price": "",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2JWBS26jKdm3mxBjb8giqy.png@webp",
+        "url": "https://jp.mercari.com/shops/product/2JWBSF9Sr5s5QuUya8YBsa",
+        "isNew": false
+      },
+      {
+        "id": "0a366295352e9871",
+        "title": "【新品カード付】Weekly Shonen Jump Issue 33 2026 【FJ1129C】",
+        "price": "",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2Ja8mgrMtCmA7mLqQcdYFe.jpg@webp",
+        "url": "https://jp.mercari.com/shops/product/2Ja8mgt8BFq4vrpGP7k7Dw",
+        "isNew": false
+      },
+      {
+        "id": "9eaf36d382cf7dd1",
+        "title": "【新品未開封】カグラバチ ジャンプロゴフィギュア 100％ 定期購読者限定",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m83402012293_1.jpg?1797669286",
+        "url": "https://jp.mercari.com/item/m83402012293",
+        "isNew": true
+      },
+      {
+        "id": "c772c183af268bb2",
+        "title": "A01/週刊少年ジャンプ 2015年22・23合併号 NARUTO外伝 新連載 第1話 ONE PIECE 巻頭カラー 尾田栄一郎 岸本斉史 付録付き Weekly Shonen Jump 2015 NARUTO GAIDEN FIRST CHAPTER",
+        "price": "",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2Jb8h5E6nCPHDWSPmCWDs6.jpg@webp",
+        "url": "https://jp.mercari.com/shops/product/2Jb8h5FMb7MnCKBbL6HiKV",
+        "isNew": true
+      },
       {
         "id": "9fccc784f7092a54",
         "title": "PSA9 ワンピースカード エース ルフィ サボ 少年ジャンプ19号",
@@ -751,44 +807,20 @@
         "isNew": false
       },
       {
-        "id": "16a20c6fb173953f",
-        "title": "週刊少年ジャンプ 2025年No.52号 表紙　ONE PIECE",
+        "id": "40dd93cc940a2d53",
+        "title": "予約 12月下旬発売 WJ定期購読限定 ONE PIECE プレミアムカードコレクション 29周年エディション 通常版4枚＋豪華版4枚 計8枚セット",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m49114298843_1.jpg?1796397144",
-        "url": "https://jp.mercari.com/item/m49114298843",
+        "image": "",
+        "url": "https://jp.mercari.com/shops/product/2JaytgcQCHfAxGeSpwxxBM",
         "isNew": false
       },
       {
-        "id": "37de32b183f298a9",
-        "title": "週刊少年ジャンプ 2025年No.36・37合併号 ポケモンコラボ表紙",
+        "id": "969d871012690d8a",
+        "title": "PSA9 るろうに剣心 ジャンプ展 50th ガードダス 2018",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m32198581958_1.jpg?1796397053",
-        "url": "https://jp.mercari.com/item/m32198581958",
+        "image": "",
+        "url": "https://jp.mercari.com/item/m85566422065",
         "isNew": false
-      },
-      {
-        "id": "dadb575d1c935858",
-        "title": "【美品】週刊少年ジャンプ 1998年 14号 HUNTER×HUNTER 新連載",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m63525228231_1.jpg?1796979135",
-        "url": "https://jp.mercari.com/item/m63525228231",
-        "isNew": false
-      },
-      {
-        "id": "1851be142d66021f",
-        "title": "【シュリンク付】週刊少年ジャンプ2026年2年B組勇者デストロイヤーず 新連載号",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m19321994890_1.jpg?1797604737",
-        "url": "https://jp.mercari.com/item/m19321994890",
-        "isNew": true
-      },
-      {
-        "id": "c1d564b41e0a116b",
-        "title": "週刊少年ジャンプ 2008年21号 ハンターハンター表紙",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m59023456478_1.jpg?1797592770",
-        "url": "https://jp.mercari.com/item/m59023456478",
-        "isNew": true
       },
       {
         "id": "19cb31b00035ed25",
@@ -818,7 +850,7 @@
         "id": "41ae37bd9bb6a2f6",
         "title": "予約 12月下旬発売 WJ定期購読限定 ONE PIECE プレミアムカードコレクション 29周年エディション 通常版4枚＋豪華版4枚 計8枚セット",
         "price": "",
-        "image": "",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2JWBrDYk44hTdFyWejwfdz.png@webp",
         "url": "https://jp.mercari.com/shops/product/2JWBrPEEaMcp2pMGQtnnnM",
         "isNew": false
       },
@@ -826,7 +858,7 @@
         "id": "82114fdc1769bc6f",
         "title": "世界24枚 PSA10 アポピスの化神 ウルトラレア 週刊少年ジャンプ付録",
         "price": "",
-        "image": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m24233821961_1.jpg?1796911326",
         "url": "https://jp.mercari.com/item/m24233821961",
         "isNew": false
       },
@@ -975,19 +1007,19 @@
         "isNew": false
       },
       {
-        "id": "8b21e81fceb877ec",
-        "title": "【新品未読】ジャンプ2021年3.4.5.6号ONE PIECE 1000話記念",
+        "id": "aca9bef35452a028",
+        "title": "BLEACH ポスター 集合イラスト　週刊少年ジャンプ　切り抜き",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m34221865036_1.jpg?1795916070",
-        "url": "https://jp.mercari.com/item/m34221865036",
-        "isNew": false
+        "image": "https://static.mercdn.net/thumb/item/webp/m62778231109_1.jpg?1796556730",
+        "url": "https://jp.mercari.com/item/m62778231109",
+        "isNew": true
       },
       {
-        "id": "2ced7e7cb86f0771",
-        "title": "【美品】激レア品！週刊少年ジャンプ 2020年31号 僕とロボコ 新連載",
+        "id": "c7a50445d5e3ee33",
+        "title": "週刊少年ジャンプ 2024年13号BGS7.5 ワンピース未読.ワンオーナー品",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m70406393637_1.jpg?1792052384",
-        "url": "https://jp.mercari.com/item/m70406393637",
+        "image": "https://static.mercdn.net/thumb/item/webp/m88855824890_1.jpg?1785569705",
+        "url": "https://jp.mercari.com/item/m88855824890",
         "isNew": false
       },
       {
@@ -1149,31 +1181,15 @@
         "image": "https://static.mercdn.net/thumb/item/webp/m47152640137_1.jpg?1785772164",
         "url": "https://jp.mercari.com/item/m47152640137",
         "isNew": false
-      },
-      {
-        "id": "ffb0b007bd0df096",
-        "title": "【シュリンク付き】週刊少年ジャンプ 2008年33号 ブリーチ表紙",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m83109484755_1.jpg?1787820332",
-        "url": "https://jp.mercari.com/item/m83109484755",
-        "isNew": false
-      },
-      {
-        "id": "36ddd008d3e68d74",
-        "title": "【美品】週刊少年ジャンプ 2000年21・22合併号 ルフィ 表紙",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m43809047571_1.jpg?1796569934",
-        "url": "https://jp.mercari.com/item/m43809047571",
-        "isNew": false
       }
     ],
-    "newCount": 1,
+    "newCount": 3,
     "error": false
   },
   "mt-mrcnoupte5ne": {
     "label": "WSJ",
     "url": "https://auctions.yahoo.co.jp/search/search?va=shonen+jump&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=weekly+shonen+jump&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -1181,7 +1197,7 @@
   "mt-mrcnzaga4i4m": {
     "label": "Gear 5 1st App",
     "url": "https://auctions.yahoo.co.jp/search/search?va=weekly+shonen+jump&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=weekly+shonen+jump+2022+17&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -1189,7 +1205,7 @@
   "mt-mrbnued87gor": {
     "label": "Gear 5 1st Cover",
     "url": "https://auctions.yahoo.co.jp/search/search?va=weekly+shonen+jump+2022+17&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=weekly+shonen+jump+2022+42&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -1197,7 +1213,7 @@
   "mt-mrcf258wnywj": {
     "label": "OP Chapter 100",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Shonen+Jump+1999+52-53&is_postage_mode=1&dest_pref_code=13&b=1&n=50&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Shonen+Jump+1999+37-38&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -1205,7 +1221,7 @@
   "mt-mrcf0vjkb2jg": {
     "label": "Supernova 1st Apps",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Shonen+Jump+2008+22-23&is_postage_mode=1&dest_pref_code=13&b=1&n=50&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Shonen+Jump+2008+22-23&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -1213,7 +1229,7 @@
   "mt-mrc9fmy7u1id": {
     "label": "Chopper 1st App",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Shonen+Jump&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Shonen+Jump+2000+23&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -1221,7 +1237,7 @@
   "mt-mrcnyst1umyo": {
     "label": "Kuma 1st App",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Sh%C5%8Dnen+Jump+2000+14&is_postage_mode=1&dest_pref_code=13&b=1&n=50&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Sh%C5%8Dnen+Jump+2002+28&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -1229,7 +1245,7 @@
   "mt-mrk2jw5rkrjo": {
     "label": "Brook 1st App",
     "url": "https://auctions.yahoo.co.jp/search/search?va=weekly+shonen+jump&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Shonen+Jump+2007+9&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -1237,7 +1253,7 @@
   "mt-mrbnz87ef3em": {
     "label": "Kagurabachi Debut",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Sh%C5%8Dnen+Jump+Issue+2023+42&is_postage_mode=1&dest_pref_code=13&b=1&n=50&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Sh%C5%8Dnen+Jump+2023+42&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -1245,7 +1261,7 @@
   "mt-mrcf3iki8yk5": {
     "label": "Fool night",
     "url": "https://auctions.yahoo.co.jp/search/search?user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=%E3%83%95%E3%83%BC%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%88&x=0&y=0",
-    "lastChecked": "2026-12-19T06:27:01.616190+00:00",
+    "lastChecked": "2026-12-19T12:37:51.381780+00:00",
     "items": [],
     "newCount": 0,
     "error": true
