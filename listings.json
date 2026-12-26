@@ -2,54 +2,407 @@
   "mdrk-wsj-001": {
     "label": "WSJ Mandarake",
     "url": "https://order.mandarake.co.jp/order/listPage/list?page=1&keyword=weekly%20shonen%20jump&lang=en",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
-    "items": [],
-    "newCount": 0,
-    "error": true
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
+    "items": [
+      {
+        "id": "497be31f6ce0ec5a",
+        "title": "Shueisha 2016 (Heisei Era 28) manga magazine Weekly Shonen Jump 2016 (Heisei Era 28) 34",
+        "price": "1,500 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/00/461/0100538461/s_01005384610.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1182745823&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "b6d583e266538bc7",
+        "title": "Shueisha 's 2027 (Reiwa 9) manga magazine Weekly Shonen Jump 2027 (Reiwa 9) 03+04",
+        "price": "300 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/06/867/0106764867/s_01067648670.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358918352&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "558ccc54af01c7ab",
+        "title": "Shueisha 2000 (Heisei Era 12) manga magazine Weekly Shonen Jump 2000 (Heisei Era 12) 23",
+        "price": "12,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/00/867/0100184867/s_010018486750.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358917078&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "3e69eb5ff9d0fd77",
+        "title": "Shueisha 2000 (Heisei Era 12) manga magazine Weekly Shonen Jump 2000 (Heisei Era 12) 24",
+        "price": "1,200 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/00/868/0100184868/s_010018486837.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358916779&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "ca67c96620ecb870",
+        "title": "Shueisha Manga Magazines from 1994 (Heisei 6) Weekly Shonen Jump 1994 (Heisei Era 6) 28 9428",
+        "price": "60,000 yen",
+        "image": "https://img.mandarake.co.jp/shopimg/00/02/540/741/s_0002540741_1.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358899970&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "9d88ad6870cee3d5",
+        "title": "Shueisha Manga Magazines from 1996 (Heisei 8) Weekly Shonen Jump 1996 (Heisei Era 8) 03+04 9603",
+        "price": "2,500 yen",
+        "image": "https://img.mandarake.co.jp/shopimg/00/02/540/734/s_0002540734_1.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358899606&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "e9ec65b749a0a4c7",
+        "title": "Shueisha Manga Magazines from 1992 (Heisei 4) Weekly Shonen Jump 1992 (Heisei Era 4) 36+37 9236",
+        "price": "30,000 yen",
+        "image": "https://img.mandarake.co.jp/shopimg/00/02/540/724/s_0002540724_1.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358899385&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "94db7758b1abef5d",
+        "title": "Shueisha 2016 (Heisei Era 28) manga magazine Weekly Shonen Jump 2016 (Heisei Era 28) 11 1611",
+        "price": "100,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/00/438/0100538438/s_0100538438155.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1343587595&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "af211491401f2e27",
+        "title": "Shueisha Manga Magazines from 2023 (Reiwa 5) Weekly Shonen Jump 2023 (Reiwa 5) 24 202324",
+        "price": "2,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/30/640/0130763640/s_01307636400.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358852338&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "0787659d8ea37c3c",
+        "title": "Shueisha 2006 (Heisei Era 18) manga magazine Weekly Shonen Jump 2006 (Heisei Era 18) 42 642",
+        "price": "800 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/00/022/0100399022/s_01003990220.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358778329&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "2b0fc43e54fa0fa3",
+        "title": "Shueisha Exhibition Catalog: Weekly Shonen Jump 50th Anniversary Exhibition Official Catalog VOL.1",
+        "price": "10,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/01/402/0101323402/s_01013234020.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358778147&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "f135d60876a766c2",
+        "title": "Masashi Kishimoto NARUTO omnibus Uzumaki Shinji Shinji Roh 1",
+        "price": "400 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/30/021/0130206021/s_01302060210.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1058671483&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "5f8d1fe786cc1336",
+        "title": "BANDAI SPIRITS WCF 週刊少年ジャンプ シャンクス&バギー&マーシャル・D・ティーチ",
+        "price": "4,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/02/06/847/0206831847/s_02068318470.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1355018820&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": true
+      },
+      {
+        "id": "30fa2bd2e7ec2770",
+        "title": "Morinaga Weekly Shonen Jump 40th Anniversary Special Project Dragon Ball x One Piece Wafer Chocolate Series : Weekly Shonen Jump 40th Anniversary Wafer Chocolate (Unopened package )",
+        "price": "80,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/97/646/0397119646/s_03971196460.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358745127&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "dc5219baeb47d425",
+        "title": "Shueisha / Ensky Shonen Jump All-Star Card Collection / WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.3 NARUTO 3-06R",
+        "price": "80,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/01/097/0301431097/s_03014310978.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358672938&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "c1835119f76c5376",
+        "title": "Shueisha/Ensky Shonen Jump All-Star Card Collection/WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.3 Haikyuu!! 3-32R",
+        "price": "7,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/01/124/0301431124/s_03014311246.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358666035&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "b3472b9fb43fd4c0",
+        "title": "Shueisha/Ensky Shonen Jump All-Star Card Collection/WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.3 My Hero Academia 3-39R",
+        "price": "6,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/55/739/0355316739/s_03553167396.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358666243&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "60897177339a7b36",
+        "title": "Shueisha/Ensky Shonen Jump All-Star Card Collection/WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.2 SLAM DUNK 2-015N",
+        "price": "5,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/344/0300857344/s_03008573441.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358732530&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "837e6dc68215e981",
+        "title": "Shueisha / Ensky Shonen Jump All Star Card Collection / WJ50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.2 Hana no Keiji 2-012N",
+        "price": "600 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/341/0300857341/s_03008573412.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358732491&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "5e2a44ef4385c475",
+        "title": "Shueisha / Ensky Shonen Jump All Star Card Collection / WJ50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.2 Yu Yu Hakusho 2-019N",
+        "price": "1,800 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/348/0300857348/s_03008573485.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358732439&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "86a24b0025697615",
+        "title": "Shueisha/Ensky Shonen All-Star Card Collection/WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.3 JoJo's Bizarre Adventure Part 6 Stone Ocean 3-07N",
+        "price": "2,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/01/098/0301431098/s_03014310982.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358732309&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "2ee5799ba5a5854d",
+        "title": "Shueisha/Ensky Shonen Jump All-Star Card Collection/WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.2 Video Girl Ai 2-011N",
+        "price": "2,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/340/0300857340/s_03008573401.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1317626621&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "bfd1332933473a3c",
+        "title": "Bandai Weekly Shonen Jump 50th Anniversary Wafer/2426545 I's 1",
+        "price": "7,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/370/0300872370/s_03008723700.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358710690&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "14b409f7a4248e4d",
+        "title": "Bandai Weekly Shonen Jump 50th Anniversary Wafer/2426545 I's 19",
+        "price": "8,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/388/0300872388/s_03008723883.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358710482&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "5be658f343a8b43a",
+        "title": "Bandai Weekly Shonen Jump 50th Anniversary Wafer/2426545 ROOKIES 18",
+        "price": "500 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/387/0300872387/s_03008723870.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1317625906&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "598837257dba3dbf",
+        "title": "Bandai Weekly Shonen Jump 50 anniversary wafers / 2426545 Rising impact 17",
+        "price": "800 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/386/0300872386/s_03008723860.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358707947&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "2efed6b2f2fa232d",
+        "title": "Shueisha Jump Shop 365-Day sticker 2017 (Single Item) February 11th",
+        "price": "1,500 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/534/0300955534/s_03009555340.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358675070&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "e13f110bda4fb4a0",
+        "title": "Shueisha Jump Shop 365-Day sticker 2017 (Single Item) March 18th",
+        "price": "6,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/563/0300955563/s_03009555630.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358675018&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "a0e5ec70dbb146bd",
+        "title": "Shueisha Manga Magazines from 2022 (Reiwa 4) Weekly Shonen Jump 2022 (Reiwa 4) 44 202244",
+        "price": "500 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/30/709/0130761709/s_01307617092.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358648654&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "396427444c7d0e4c",
+        "title": "Weekly Shonen Jump 2021 (Reiwa 3) 29 202129 / Yuta Kawae \"Sleeping & Gang\" (Reading)",
+        "price": "300 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/30/794/0130214794/s_01302147949.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1202652333&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "bb424a22ca576f0c",
+        "title": "Weekly Shonen Jump 40th Anniversary Special Project: Dragon Ball x One Piece Wafer Chocolate Vol. Series : Piccolo& Portgas D. Ace 7",
+        "price": "6,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/516/0300835516/s_03008355166.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358632274&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "83306eb17f970efd",
+        "title": "Shueisha Weekly Shonen Jump Ryu Fujisaki Ryudaji [Soul Hunter (Hoshin Engi)] Telephone Card (Teleca)",
+        "price": "500 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/001/0300550001/s_03005500019.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358597577&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "cc928d39ce0e54d4",
+        "title": "Bandai Spirits Weekly Shonen Jump Chibi Gurumi 2-piece set Satoru Gojou and Sukuna (Fushiguro)",
+        "price": "3,500 yen",
+        "image": "https://img.mandarake.co.jp/shopimg/00/01/311/363/s_0001311363_1.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358562529&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "59910a6b80dd01ed",
+        "title": "Shueisha 2026 (Reiwa 8) manga magazine Weekly Shonen Jump 2026 (Reiwa 8) 09",
+        "price": "600 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/01/11/384/0111758384/s_01117583840.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1332841873&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "b0cd5132e0a42026",
+        "title": "Shueisha/Ensky Shonen Jump All-Star Card Collection/WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.1 Dragon Ball 1-34R",
+        "price": "36,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/852/0300743852/s_03007438527.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358422688&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "fd700c944921bbd4",
+        "title": "Shueisha / Bandai jump Exhibition 50ThAnniversary recommend !! Pirates 1-20R",
+        "price": "500 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/838/0300743838/s_03007438380.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1121429347&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "ed31f50afbe6f0a0",
+        "title": "Shueisha / Bandai jump Exhibition 50ThAnniversary Tsuide ni Tonchinkan 1-36R",
+        "price": "800 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/854/0300743854/s_03007438540.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1070858060&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "56b35c79d5064894",
+        "title": "Shueisha/Ensky Shonen All-Star Card Collection/WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.1 JoJo's Bizarre Adventure 1-40R",
+        "price": "4,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/858/0300743858/s_03007438580.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358401407&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "d3873d02fefb0dc3",
+        "title": "Shueisha / Bandai jump Exhibition 50ThAnniversary CITY HUNTER 1-35R",
+        "price": "4,500 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/853/0300743853/s_03007438531.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1123109844&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "f77f3022f4b7b2b6",
+        "title": "Shueisha/Ensky Shonen Jump All-Star Card Collection/WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.1 Captain Tsubasa 1-26R",
+        "price": "15,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/844/0300743844/s_03007438447.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358423338&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "217a498e86d65bf0",
+        "title": "Shueisha / Bandai jump Exhibition 50ThAnniversary High School! Kimengumi 1-29R",
+        "price": "1,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/847/0300743847/s_03007438471.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1097468657&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "5be57843ca9803f8",
+        "title": "Shueisha / Ensky Shonen Jump All-Star Card Collection / WJ 50th Anniversary Exhibition Weekly Shonen Jump Exhibition VOL.1 Kochira Katsushika-ku Kameari Kouen-mae Hashutsujo 1-17R",
+        "price": "2,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/835/0300743835/s_03007438350.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1358414264&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "9c8963f0443bc6df",
+        "title": "Shueisha / Bandai jump Exhibition 50ThAnniversary Kinnikuman 1-23R",
+        "price": "4,500 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/841/0300743841/s_03007438411.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1097467435&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "c885d91d43f9d37a",
+        "title": "Shueisha / Bandai Jump Exhibition 50th Anniversary BASTARD 1-44R",
+        "price": "3,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/862/0300743862/s_03007438625.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1097468410&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "6aa393a9fb5063e8",
+        "title": "Shueisha / Bandai jump Exhibition 50ThAnniversary Sakigake! Otoko Juku 1-37R",
+        "price": "2,200 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/855/0300743855/s_03007438550.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1097468319&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "c16be66f1ffb38ad",
+        "title": "Shueisha / Bandai jump Exhibition 50ThAnniversary Fist of the North Star 1-32R",
+        "price": "7,500 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/850/0300743850/s_03007438500.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1123108310&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "a13a20a82170b94a",
+        "title": "Shueisha / Bandai Jump Exhibition 50th Anniversary Wingman 1-31R",
+        "price": "3,000 yen",
+        "image": "https://img.mandarake.co.jp/webshopimg/03/00/849/0300743849/s_03007438490.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1123099496&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      },
+      {
+        "id": "e630d1c53df17e6e",
+        "title": "Bandai Spirits Weekly Shonen Jump WCF Chain Saw Man and Pochita",
+        "price": "4,200 yen",
+        "image": "https://img.mandarake.co.jp/shopimg/00/02/531/172/s_0002531172_1.jpg",
+        "url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1315032159&ref=list&keyword=weekly%20shonen%20jump&lang=en",
+        "isNew": false
+      }
+    ],
+    "newCount": 7,
+    "error": false
   },
   "mt-mrctgd811nm0": {
     "label": "WSJ Rakuten",
     "url": "https://fril.jp/s?query=%E9%80%B1%E5%88%8A%E5%B0%91%E5%B9%B4%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [
       {
-        "id": "64f59bf1ca1c4f66",
-        "title": "未開封　週刊少年ジャンプ50周年一番くじ　タルルートくん　ラッキーマン　シティーハンター　北斗の拳　G賞クリアファイルセット全4枚",
-        "price": "1299円",
-        "image": "https://img.fril.jp/img/840602283/m/2897463101.JPG?1782886581",
-        "url": "https://item.fril.jp/430c8b2fc058518e1c2c20163249855e",
-        "isNew": true
-      },
-      {
-        "id": "377d0b311541f7fe",
-        "title": "[新品未開封]週刊少年ジャンプ ロゴフィギュア 呪術廻戦 モジュロ ≡ 芥見下々バンダイナムコ バンプレスト 応募者全員サービス",
-        "price": "3200円",
-        "image": "https://img.fril.jp/img/872961651/m/3039456034.jpg?1797746631",
-        "url": "https://item.fril.jp/15026e20257565d750bf04dfd3d0b437",
-        "isNew": false
-      },
-      {
-        "id": "c7521ae6424f9603",
-        "title": "[新品未開封]週刊少年ジャンプ ロゴフィギュア 銀魂 真選組 edition バンダイナムコ バンプレスト",
-        "price": "6400円",
-        "image": "https://img.fril.jp/img/873936473/m/3044396627.jpg?1798095812",
-        "url": "https://item.fril.jp/04e1a45797dd2df3c29e5cc310dee33e",
-        "isNew": false
-      },
-      {
-        "id": "8425cf80b984660e",
-        "title": "​希少 週刊少年ジャンプ 1993年9号 孫悟飯　超サイヤ人2覚醒　ドラゴンボール",
-        "price": "14002円",
-        "image": "https://img.fril.jp/img/838715194/m/2890107003.jpg?1782011811",
-        "url": "https://item.fril.jp/6b08594fd7d86b3a1ac55f83d2783d56",
-        "isNew": false
-      },
-      {
-        "id": "8b20498b88a808bf",
-        "title": "週刊少年ジャンプ アクリルminiフィギュア 10体セット Bコース",
-        "price": "1199円",
-        "image": "https://img.fril.jp/img/559910637/m/1718575409.jpg?1667137152",
-        "url": "https://item.fril.jp/9c4c895641ba2a80874f811398c3fe8d",
+        "id": "c6f8a7e555656412",
+        "title": "週刊少年ジャンプ1994年3-4号※ドラゴンボール巻頭※スラムダンク特大ポスター",
+        "price": "19980円",
+        "image": "https://img.fril.jp/img/874449631/m/3046988658.jpg?1798273112",
+        "url": "https://item.fril.jp/4b0044c6d498dc7e26425f4edb7a7016",
         "isNew": true
       },
       {
@@ -61,12 +414,36 @@
         "isNew": false
       },
       {
-        "id": "10e1547ea53f9e0e",
-        "title": "週刊少年ジャンプ 1993年 45号 スラムダンク マイケル・ジョーダン 井上雄",
-        "price": "36200円",
-        "image": "https://img.fril.jp/img/834015571/m/2872688705.jpg?1780027591",
-        "url": "https://item.fril.jp/3b384277d59a23a2eb99d5f426a52557",
+        "id": "203ef3be7e527b0e",
+        "title": "鬼滅の刃 刀鍛冶の里編 複製原画 週刊少年ジャンプ 24号 複製原稿",
+        "price": "2500円",
+        "image": "https://img.fril.jp/img/874413463/m/3046775642.jpg?1798260434",
+        "url": "https://item.fril.jp/f87a01f5425f3b2942d21989badd497e",
+        "isNew": true
+      },
+      {
+        "id": "b5c6573351156d0c",
+        "title": "アニメヒロインミニアルバム　ニセコイ　４ｓｅａｓｏｎｓ(ｖｏｌ．３) 鶫誠士郎 ジャンプＣ／古味直志(著者),週刊少年ジャンプ編集部(編者)",
+        "price": "445円",
+        "image": "https://img.fril.jp/img/874353152/m/3046700312.jpg?1798256016",
+        "url": "https://item.fril.jp/a865228b734165695802d6b943414770",
+        "isNew": true
+      },
+      {
+        "id": "8425cf80b984660e",
+        "title": "​希少 週刊少年ジャンプ 1993年9号 孫悟飯　超サイヤ人2覚醒　ドラゴンボール",
+        "price": "14002円",
+        "image": "https://img.fril.jp/img/838715194/m/2890107003.jpg?1782011811",
+        "url": "https://item.fril.jp/6b08594fd7d86b3a1ac55f83d2783d56",
         "isNew": false
+      },
+      {
+        "id": "801d731891b2b52e",
+        "title": "呪術廻戦 週刊少年ジャンプ付録セット【最終出品】",
+        "price": "750円",
+        "image": "https://img.fril.jp/img/874395831/m/3046663035.jpg?1798254100",
+        "url": "https://item.fril.jp/798ab8298648ff6c477ce1ccce924149",
+        "isNew": true
       },
       {
         "id": "844052345e7e2db3",
@@ -77,60 +454,28 @@
         "isNew": true
       },
       {
-        "id": "dd92b3760a11c381",
-        "title": "週刊少年ジャンプ 2013年37・38合併号 9月2日号 Jヒロイン水着ポスター付 ONE PIECE",
-        "price": "2200円",
-        "image": "https://img.fril.jp/img/874273330/m/3046171781.jpg?1798203568",
-        "url": "https://item.fril.jp/40c682cde73ee4f53209090af6788dac",
+        "id": "10e1547ea53f9e0e",
+        "title": "週刊少年ジャンプ 1993年 45号 スラムダンク マイケル・ジョーダン 井上雄",
+        "price": "36200円",
+        "image": "https://img.fril.jp/img/834015571/m/2872688705.jpg?1780027591",
+        "url": "https://item.fril.jp/3b384277d59a23a2eb99d5f426a52557",
+        "isNew": false
+      },
+      {
+        "id": "0632e01984ad2911",
+        "title": "JF2027 週刊少年ジャンプ 名刺カード 呪術廻戦 五条悟　虎杖悠仁",
+        "price": "2549円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/4abd39b2f7ace6ec16e287f9a254d6c3",
         "isNew": true
       },
       {
         "id": "d4fc3ebf01f061eb",
         "title": "週刊少年ジャンプ1995年7号ドラゴンボール連載500回記念号ワイド表紙 Weekly Shonen Jump 1995 No.7",
         "price": "40720円",
-        "image": "https://img.fril.jp/img/866694360/m/3009620459.jpg?1795478056",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
         "url": "https://item.fril.jp/5815a13baa3dd161b20420d19e4fc0f9",
         "isNew": false
-      },
-      {
-        "id": "3673e96e073b49ab",
-        "title": "週刊少年ジャンプ 1978年45号 コブラ新連載 W Shonen Jump 1978 No.45",
-        "price": "45120円",
-        "image": "https://img.fril.jp/img/862040325/m/2989605256.jpg?1793446661",
-        "url": "https://item.fril.jp/6b904a908eec3cd5acc0010837063d27",
-        "isNew": false
-      },
-      {
-        "id": "fc766c36c4433300",
-        "title": "【飾磨店】 中古 ワンピの実ルフィ＆エース＆ヤマト3体セット+限定ポストカード週刊少年ジャンプ2021年No.40応募者全員サービス",
-        "price": "2980円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/adfeb6aa2134c1a28c57643d625527fd",
-        "isNew": true
-      },
-      {
-        "id": "ac3967d10897c205",
-        "title": "週刊少年ジャンプ 1993年17号 ドラゴンボール表紙 スラムダンク 幽遊白書 Weekly Shonen Jump 1993",
-        "price": "10140円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/48957af863e8cadee377aae57c95986b",
-        "isNew": false
-      },
-      {
-        "id": "bb3aca6aea86ebf8",
-        "title": "豆ガシャ本 週刊少年ジャンプ ジャンプコミックスコレクション06 食戟のソーマ１",
-        "price": "799円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/2c7da7428c32fe88caae20fd478a76ff",
-        "isNew": true
-      },
-      {
-        "id": "b8f62bced74eeb63",
-        "title": "豆ガシャ本 週刊少年ジャンプ ジャンプコミックスコレクション06 NARUTO",
-        "price": "1399円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/52ff38fa4c8752d25cf47f9e6628e210",
-        "isNew": true
       },
       {
         "id": "6aebf701567b1cc1",
@@ -141,27 +486,35 @@
         "isNew": false
       },
       {
-        "id": "ae66d06dca77f04c",
-        "title": "週刊少年ジャンプ 2021年26号 呪術廻戦 表紙 巻頭カラー 150話Weekly Shonen Jump 2021 No26",
+        "id": "3673e96e073b49ab",
+        "title": "週刊少年ジャンプ 1978年45号 コブラ新連載 W Shonen Jump 1978 No.45",
+        "price": "45120円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/6b904a908eec3cd5acc0010837063d27",
+        "isNew": false
+      },
+      {
+        "id": "dd92b3760a11c381",
+        "title": "週刊少年ジャンプ 2013年37・38合併号 9月2日号 Jヒロイン水着ポスター付 ONE PIECE",
         "price": "2200円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/fb0773f307ee89b986f34d2e73e78ed7",
+        "url": "https://item.fril.jp/40c682cde73ee4f53209090af6788dac",
         "isNew": true
       },
       {
-        "id": "662720e62d116d18",
-        "title": "週刊少年ジャンプ 1998年19号 るろうに剣心 巻頭Weekly Shonen Jump 1998 No.19 Kenshin",
-        "price": "9820円",
+        "id": "cd39faaaa46ee468",
+        "title": "週刊少年ジャンプ 2023年 42号 カグラバチ 新連載 Shonen Jump 2023 No.42 Kagurabachi",
+        "price": "20040円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/028d23a80f81a29a2dbf14fd37187cd6",
-        "isNew": true
+        "url": "https://item.fril.jp/66176bee4e655e8502a9f2d6915cab24",
+        "isNew": false
       },
       {
-        "id": "b4c7292def2fdf94",
-        "title": "復刻版 週刊少年ジャンプ 1986年 26号 北斗の拳 Reprint Shon",
-        "price": "2520円",
+        "id": "51a7b4df015723f1",
+        "title": "週刊少年ジャンプ1973年28号はだしのゲン/味平 WSJ 1973 #28 Barefoot Gen Ajihei",
+        "price": "2600円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/fc66d735374e5908e04008beb7f388cd",
+        "url": "https://item.fril.jp/aa154283c23e2189ea4016b1032496e9",
         "isNew": false
       },
       {
@@ -173,20 +526,44 @@
         "isNew": false
       },
       {
-        "id": "72804942e8bb9dc0",
-        "title": "【超美品】週刊少年ジャンプ1989年　37号　ドラゴンボール",
-        "price": "33333円",
+        "id": "56c351de01070f01",
+        "title": "週刊少年ジャンプ 2016年11号 鬼滅の刃 新連載 Shonen Jump No.11 Demon Slayer Ep.1",
+        "price": "35100円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/42b1420c29b8104f331c484f9900af2d",
+        "url": "https://item.fril.jp/97d047d4178a561976553b812b394897",
+        "isNew": false
+      },
+      {
+        "id": "ae66d06dca77f04c",
+        "title": "週刊少年ジャンプ 2021年26号 呪術廻戦 表紙 巻頭カラー 150話Weekly Shonen Jump 2021 No26",
+        "price": "2200円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/fb0773f307ee89b986f34d2e73e78ed7",
+        "isNew": false
+      },
+      {
+        "id": "662720e62d116d18",
+        "title": "週刊少年ジャンプ 1998年19号 るろうに剣心 巻頭Weekly Shonen Jump 1998 No.19 Kenshin",
+        "price": "9820円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/028d23a80f81a29a2dbf14fd37187cd6",
+        "isNew": false
+      },
+      {
+        "id": "b8f62bced74eeb63",
+        "title": "豆ガシャ本 週刊少年ジャンプ ジャンプコミックスコレクション06 NARUTO",
+        "price": "1399円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/52ff38fa4c8752d25cf47f9e6628e210",
         "isNew": true
       },
       {
-        "id": "51a7b4df015723f1",
-        "title": "週刊少年ジャンプ1973年28号はだしのゲン/味平 WSJ 1973 #28 Barefoot Gen Ajihei",
-        "price": "2600円",
+        "id": "bb3aca6aea86ebf8",
+        "title": "豆ガシャ本 週刊少年ジャンプ ジャンプコミックスコレクション06 食戟のソーマ１",
+        "price": "799円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/aa154283c23e2189ea4016b1032496e9",
-        "isNew": false
+        "url": "https://item.fril.jp/2c7da7428c32fe88caae20fd478a76ff",
+        "isNew": true
       },
       {
         "id": "899cf81502a79eed",
@@ -194,22 +571,30 @@
         "price": "390円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
         "url": "https://item.fril.jp/c42130c34303f82429dfe3be7b6645a6",
+        "isNew": false
+      },
+      {
+        "id": "fc766c36c4433300",
+        "title": "【飾磨店】 中古 ワンピの実ルフィ＆エース＆ヤマト3体セット+限定ポストカード週刊少年ジャンプ2021年No.40応募者全員サービス",
+        "price": "2980円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/adfeb6aa2134c1a28c57643d625527fd",
         "isNew": true
       },
       {
-        "id": "72fc7c1e03253651",
-        "title": "週刊少年ジャンプ 名刺カードコレクション 悪祓士のキヨシくん 祓清",
-        "price": "700円",
+        "id": "20b98b0f4581edf8",
+        "title": "【週末限定セール！】週刊少年ジャンプ ワンピース 3号つながるロングポスター",
+        "price": "1400円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/311322c4ca96bc82bc90a03156c61c8c",
+        "url": "https://item.fril.jp/e233852f338d42d3e3d2153933b4909e",
         "isNew": true
       },
       {
-        "id": "87b375d4a62eff73",
-        "title": "​週刊少年ジャンプ 1979年 52号 コブラ新連載 W.S.Jump No.5",
-        "price": "20510円",
+        "id": "b4c7292def2fdf94",
+        "title": "復刻版 週刊少年ジャンプ 1986年 26号 北斗の拳 Reprint Shon",
+        "price": "2520円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/8c192aac687f2464a8240b430ac9c3f8",
+        "url": "https://item.fril.jp/fc66d735374e5908e04008beb7f388cd",
         "isNew": false
       },
       {
@@ -221,19 +606,19 @@
         "isNew": false
       },
       {
-        "id": "56c351de01070f01",
-        "title": "週刊少年ジャンプ 2016年11号 鬼滅の刃 新連載 Shonen Jump No.11 Demon Slayer Ep.1",
-        "price": "35100円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/97d047d4178a561976553b812b394897",
-        "isNew": false
-      },
-      {
         "id": "3844bef95c60226a",
         "title": "週刊少年ジャンプ 1984年 5 6合併号 Shonen Jump 1984 5 鳥山明　キン肉マン　Dr.スランプ",
         "price": "6000円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
         "url": "https://item.fril.jp/67cdd248a626105539d652c26df944fd",
+        "isNew": false
+      },
+      {
+        "id": "f49b699557465fe8",
+        "title": "週刊少年ジャンプ 2004年26号 家庭教師ヒットマンREBORN! 新連載 Weekly Shonen Jump 2004 26",
+        "price": "13100円",
+        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
+        "url": "https://item.fril.jp/927fbbfaedf2f35f9efe3874d1cf7fa7",
         "isNew": false
       },
       {
@@ -253,12 +638,12 @@
         "isNew": false
       },
       {
-        "id": "b596f14b6689611d",
-        "title": "​週刊少年ジャンプ 1980年 33号 鳥山明 Dr.スランプ Weekly Shonen Jump 1980 No.33",
-        "price": "20120円",
+        "id": "72804942e8bb9dc0",
+        "title": "【超美品】週刊少年ジャンプ1989年　37号　ドラゴンボール",
+        "price": "33333円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/6142f1bf87dac5fc12afc9d9f0547c4c",
-        "isNew": false
+        "url": "https://item.fril.jp/42b1420c29b8104f331c484f9900af2d",
+        "isNew": true
       },
       {
         "id": "ca309e09fdacece2",
@@ -277,14 +662,6 @@
         "isNew": false
       },
       {
-        "id": "ebcda1f05bb4b41b",
-        "title": "【希少・連載200回記念】週刊少年ジャンプ 1984年1・2号 Dr.スランプ アラレちゃん 鳥山明 表紙 巻頭カラー 当時物",
-        "price": "19800円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/d88ea280753a2f9927550032464b6635",
-        "isNew": false
-      },
-      {
         "id": "ff0a15a40ba9fa69",
         "title": "週刊少年ジャンプ 1986年26号 北斗の拳 表紙 JUMP 1986 No.26",
         "price": "2620円",
@@ -293,46 +670,94 @@
         "isNew": false
       },
       {
-        "id": "d77acb2058305281",
-        "title": "ジャンプフェスタ　週刊少年ジャンプ　ジャンプショップ　　ステッカー",
-        "price": "1200円",
+        "id": "ebcda1f05bb4b41b",
+        "title": "【希少・連載200回記念】週刊少年ジャンプ 1984年1・2号 Dr.スランプ アラレちゃん 鳥山明 表紙 巻頭カラー 当時物",
+        "price": "19800円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/565e9b8f2d5ab75fbbbcec5b615d39ca",
-        "isNew": true
-      },
-      {
-        "id": "4476f07ee4a64501",
-        "title": "【希少・新連載号】週刊少年ジャンプ 1981年40号 キャッツ♥アイ 北条司 当時物 昭和ジャンプ 美品",
-        "price": "42000円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/0c601827bba6fc17e2e871b1f6c2205d",
+        "url": "https://item.fril.jp/d88ea280753a2f9927550032464b6635",
         "isNew": false
       },
       {
-        "id": "6350c81518613dfb",
-        "title": "週刊少年ジャンプ 1998年 20号 I\"s 表紙 巻頭カラーWeekly Shonen Jump 1998 No.20 I\"s",
-        "price": "5320円",
+        "id": "b596f14b6689611d",
+        "title": "​週刊少年ジャンプ 1980年 33号 鳥山明 Dr.スランプ Weekly Shonen Jump 1980 No.33",
+        "price": "20120円",
         "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/d14be6e48231d371acd51562a1679786",
+        "url": "https://item.fril.jp/6142f1bf87dac5fc12afc9d9f0547c4c",
         "isNew": false
-      },
-      {
-        "id": "002e7d63c07b0929",
-        "title": "【新品未読】週刊少年ジャンプ 2026年33号 連載 付録 ワンピースカード付き",
-        "price": "1530円",
-        "image": "https://asset.fril.jp/assets/new_web/item_square_dummy-e093d031b2a9738d2115341c1aa868b76ba6b0aa513492bd0068e673e7a6d3f6.png",
-        "url": "https://item.fril.jp/2c4fdc8ec98a3e9647d8722c651bee53",
-        "isNew": true
       }
     ],
-    "newCount": 2,
+    "newCount": 6,
     "error": false
   },
   "mt-mrct047xjftr": {
     "label": "WSJ Mercari 1",
     "url": "https://jp.mercari.com/search?keyword=weekly%20shonen%20jump&status=on_sale&sort=created_time&order=desc",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [
+      {
+        "id": "ace8d06c866789d1",
+        "title": "週刊少年ジャンプ 1998年9号 ジョジョ ONE PIECE",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m12613963120_1.jpg?1798275615",
+        "url": "https://jp.mercari.com/item/m12613963120",
+        "isNew": true
+      },
+      {
+        "id": "334e57d4e63ee5c6",
+        "title": "週刊少年ジャンプ 1998年25号 遊戯王 表紙 当時物",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m78754708251_1.jpg?1798269728",
+        "url": "https://jp.mercari.com/item/m78754708251",
+        "isNew": true
+      },
+      {
+        "id": "87f93f5ecf2865e9",
+        "title": "ジャンプフェスタ2027 ワンピース LUFFY’s WEEKLY 2個セット",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m41037151272_1.jpg?1798262114",
+        "url": "https://jp.mercari.com/item/m41037151272",
+        "isNew": true
+      },
+      {
+        "id": "bd9f062be964bce6",
+        "title": "[Unopened] Weekly Shonen Jump Issue 33",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m10412993455_1.jpg?1798262181",
+        "url": "https://jp.mercari.com/item/m10412993455",
+        "isNew": true
+      },
+      {
+        "id": "982918b7aaa81803",
+        "title": "【中古】アクリルスタンド・アクリルパネル スズメ 「しのびごと アクリルスターブロックコレクション 第1弾」 NEXT WEEKLY SHONEN JUMPフェスグッズ",
+        "price": "",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2JbSdVepFMTqHuJsSmL8mL.webp@webp",
+        "url": "https://jp.mercari.com/shops/product/2JbSdVfiBbBMEXSSXFTzWi",
+        "isNew": true
+      },
+      {
+        "id": "a5d32d8b89a9b5cf",
+        "title": "【中古】アクリルスタンド・アクリルパネル ひまり＆ほのか＆カンナ アクリルフィギュア3体セット 「ひまてん!」 NEXT WEEKLY SHONEN JUMPフェスグッズ",
+        "price": "",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2JbSScAFHucMvF6B6PBeby.webp@webp",
+        "url": "https://jp.mercari.com/shops/product/2JbSScB8GxznTQLRLZRCav",
+        "isNew": true
+      },
+      {
+        "id": "639ea0e1ebb68145",
+        "title": "[Unopened] Weekly Shonen Jump Issue 33",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m61380453473_1.jpg?1798254362",
+        "url": "https://jp.mercari.com/item/m61380453473",
+        "isNew": true
+      },
+      {
+        "id": "59f98a49d2b3a73c",
+        "title": "【美品】週刊少年ジャンプ 1987年 8号 ドラゴンボール 表紙 当時物 レア",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m73016708822_1.jpg?1798254047",
+        "url": "https://jp.mercari.com/item/m73016708822",
+        "isNew": true
+      },
       {
         "id": "7213d02e98f772fe",
         "title": "週刊少年ジャンプ 2025年No.36・37合併号 ポケモンコラボ表紙",
@@ -350,74 +775,74 @@
         "isNew": true
       },
       {
-        "id": "bfa1f491f6ba4a87",
-        "title": "【新品•シュリンク付き】週刊少年ジャンプ2号 悪祓士のキヨシ表紙コレクション",
+        "id": "e9e6f8e393c1dcdc",
+        "title": "BLEACH ブリーチ 15巻 着せ替えカバー ジャンプ付録 一護 恋次 ルキア",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m26872262468_1.jpg?1798250569",
-        "url": "https://jp.mercari.com/item/m26872262468",
-        "isNew": true
-      },
-      {
-        "id": "f98a72377260a411",
-        "title": "呪術廻戦 禪院直哉 オールスター缶バッジ 5個",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m12411539683_1.jpg?1797165935",
-        "url": "https://jp.mercari.com/item/m12411539683",
+        "image": "",
+        "url": "https://jp.mercari.com/item/m13598733752",
         "isNew": false
       },
       {
-        "id": "f9798aab029201a7",
-        "title": "[Unopened] Weekly Shonen Jump Issue 33",
+        "id": "528052e7b4b340c0",
+        "title": "週刊少年ジャンプ 2027年 3・4合併号 新品 シュリンク付き",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m61301652045_1.jpg?1798211742",
-        "url": "https://jp.mercari.com/item/m61301652045",
-        "isNew": true
-      },
-      {
-        "id": "cf0eba01e8a83fe8",
-        "title": "JUMPFESTA限定 ONE PIECE LUFFY's フィギュア",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m12937674804_1.jpg?1798210072",
-        "url": "https://jp.mercari.com/item/m12937674804",
-        "isNew": true
-      },
-      {
-        "id": "6b19d17e304a5403",
-        "title": "週刊少年ジャンプ 1999年46号 ワンピース ハンターハンター 表紙",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m62027999384_1.jpg?1798207128",
-        "url": "https://jp.mercari.com/item/m62027999384",
-        "isNew": true
-      },
-      {
-        "id": "ed3625de24f5dd7a",
-        "title": "週刊少年ジャンプ 2022年44号 アオのハコ BLEACH付録付 JUMP",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m17669273589_1.jpg?1796549662",
-        "url": "https://jp.mercari.com/item/m17669273589",
+        "image": "",
+        "url": "https://jp.mercari.com/item/m79719015247",
         "isNew": false
       },
       {
-        "id": "9274a77f859f7de8",
-        "title": "週刊少年ジャンプ1997年13号 ジョジョ10周年記念号",
+        "id": "62fdc3e02bb678e8",
+        "title": "『ONE PIECE』 LUFFY‘s WEEKLY SHONEN JUMP",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m46352246086_1.jpg?1798205172",
-        "url": "https://jp.mercari.com/item/m46352246086",
-        "isNew": true
+        "image": "",
+        "url": "https://jp.mercari.com/item/m49442462174",
+        "isNew": false
       },
       {
-        "id": "9b1fdf4282acd37b",
-        "title": "【PSA9】ワンピース カードゲーム モンキー・D・ルフィ P-033",
+        "id": "c295dee88f12ca67",
+        "title": "LUFFY’s WEEKLY SHONEN JUMP LOGOTYPE 2個",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m60420235893_1.jpg?1796915949",
-        "url": "https://jp.mercari.com/item/m60420235893",
+        "image": "",
+        "url": "https://jp.mercari.com/item/m13869302517",
+        "isNew": false
+      },
+      {
+        "id": "c1d564b41e0a116b",
+        "title": "週刊少年ジャンプ 2008年21号 ハンターハンター表紙",
+        "price": "",
+        "image": "",
+        "url": "https://jp.mercari.com/item/m59023456478",
+        "isNew": false
+      },
+      {
+        "id": "cfd33d251b264d02",
+        "title": "※カードなし ※ONE PIECE magazine Vol.20 ルフィ特集",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m87896280631_1.jpg?1798026830",
+        "url": "https://jp.mercari.com/item/m87896280631",
+        "isNew": false
+      },
+      {
+        "id": "064dd3b8317aedf9",
+        "title": "【シュリンク付き】週刊少年ジャンプ 2006年8号 BLEACH表紙 当時物",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m70299602891_1.jpg?1788707282",
+        "url": "https://jp.mercari.com/item/m70299602891",
+        "isNew": false
+      },
+      {
+        "id": "27cf8c58781e7123",
+        "title": "【POP17】PSA10 モンキー・D・ルフィ ワンピーベリーマッチ",
+        "price": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m16979664857_1.jpg?1798020723",
+        "url": "https://jp.mercari.com/item/m16979664857",
         "isNew": false
       },
       {
         "id": "ec1e72fa2ed4daf2",
         "title": "ONE PIECE 29th Card P-159 Jump 33 Set",
         "price": "",
-        "image": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m37568542557_1.jpg?1797776390",
         "url": "https://jp.mercari.com/item/m37568542557",
         "isNew": false
       },
@@ -425,7 +850,7 @@
         "id": "5ae549344d49b36a",
         "title": "【シュリンク付き新品未使用】週刊少年ジャンプ 2027年２号ONEPIECE付録",
         "price": "",
-        "image": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m57512626977_1.jpg?1797951709",
         "url": "https://jp.mercari.com/item/m57512626977",
         "isNew": false
       },
@@ -433,7 +858,7 @@
         "id": "e70632e427b81b37",
         "title": "PSA10 ワンピース ルフィ ST01-001 Luffy レカフィグ",
         "price": "",
-        "image": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m90828586650_1.jpg?1797951451",
         "url": "https://jp.mercari.com/item/m90828586650",
         "isNew": false
       },
@@ -441,7 +866,7 @@
         "id": "66f172ebdc12d33e",
         "title": "PSA10 ワンピース ルフィ P-043 Luffy 少年ジャンプ",
         "price": "",
-        "image": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m41943879666_1.jpg?1797950766",
         "url": "https://jp.mercari.com/item/m41943879666",
         "isNew": false
       },
@@ -449,7 +874,7 @@
         "id": "80c8d69cea584eb2",
         "title": "PSA10 2枚 連番 ワンピース ルフィ P-043 Luffy 少年ジャンプ",
         "price": "",
-        "image": "",
+        "image": "https://static.mercdn.net/thumb/item/webp/m63419088567_1.jpg?1797950244",
         "url": "https://jp.mercari.com/item/m63419088567",
         "isNew": false
       },
@@ -483,14 +908,6 @@
         "price": "",
         "image": "https://static.mercdn.net/thumb/item/webp/m73148380577_1.jpg?1797868994",
         "url": "https://jp.mercari.com/item/m73148380577",
-        "isNew": false
-      },
-      {
-        "id": "7cb092351962d7c0",
-        "title": "JF2027 ワンピース LUFFY’s WEEKLY SHONEN JUMP",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m21875454031_1.jpg?1797838532",
-        "url": "https://jp.mercari.com/item/m21875454031",
         "isNew": false
       },
       {
@@ -558,59 +975,51 @@
         "isNew": false
       },
       {
-        "id": "8aef9a8c41729abc",
-        "title": "LECAFIG ONE PIECE 剣闘士ルーシー ワンピースカードゲーム ルーシー リーダーパラレル OP11-022 フィギュア付き 新品未開封",
+        "id": "9ae3eb9647107385",
+        "title": "【PSA7】王冠ルフィ 043 161143418",
         "price": "",
-        "image": "https://assets.mercari-shops-static.com/-/small/plain/2JWBS26jKdm3mxBjb8giqy.png@webp",
-        "url": "https://jp.mercari.com/shops/product/2JWBSF9Sr5s5QuUya8YBsa",
+        "image": "https://static.mercdn.net/thumb/item/webp/m81584784036_1.jpg?1794491648",
+        "url": "https://jp.mercari.com/item/m81584784036",
         "isNew": false
       },
       {
-        "id": "c772c183af268bb2",
-        "title": "A01/週刊少年ジャンプ 2015年22・23合併号 NARUTO外伝 新連載 第1話 ONE PIECE 巻頭カラー 尾田栄一郎 岸本斉史 付録付き Weekly Shonen Jump 2015 NARUTO GAIDEN FIRST CHAPTER",
+        "id": "75a5803d92391191",
+        "title": "【新品 シュリンク付き】週刊少年ジャンプ 2026年32号 ナツコミ 魔男のイチ",
         "price": "",
-        "image": "https://assets.mercari-shops-static.com/-/small/plain/2Jb8h5E6nCPHDWSPmCWDs6.jpg@webp",
-        "url": "https://jp.mercari.com/shops/product/2Jb8h5FMb7MnCKBbL6HiKV",
+        "image": "https://static.mercdn.net/thumb/item/webp/m84142823240_1.jpg?1786955861",
+        "url": "https://jp.mercari.com/item/m84142823240",
         "isNew": false
       },
       {
-        "id": "9fccc784f7092a54",
-        "title": "PSA9 ワンピースカード エース ルフィ サボ 少年ジャンプ19号",
+        "id": "c8264a4f295f61b2",
+        "title": "【中古】アクリルスタンド・アクリルパネル 家守殿一 「ひまてん! アクリルスターブロックコレクション 第1弾」 NEXT WEEKLY SHONEN JUMPフェスグッズ",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m99880345813_1.jpg?1780911196",
-        "url": "https://jp.mercari.com/item/m99880345813",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2Jax6egZGovMSdM3qLGQhK.webp@webp",
+        "url": "https://jp.mercari.com/shops/product/2Jax6ehW4Jh7MjpZTAHmMb",
         "isNew": false
       },
       {
-        "id": "6209cd1b5ea1b94d",
-        "title": "【美品未開封】激レア品！週刊少年ジャンプ 2024年42号 しのびごと 新連載号",
+        "id": "d50c4988cd610a81",
+        "title": "【中古】アクリルスタンド・アクリルパネル 叶穂乃花(目開き) 「ひまてん! アクリルスターブロックコレクション 第1弾」 NEXT WEEKLY SHONEN JUMPフェスグッズ",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m76515605138_1.jpg?1791883898",
-        "url": "https://jp.mercari.com/item/m76515605138",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2Jax6ee8PtS5E6RKGqYimy.webp@webp",
+        "url": "https://jp.mercari.com/shops/product/2Jax6ef5VfnPf33peAz7SP",
         "isNew": false
       },
       {
-        "id": "660b76c7c61c3369",
-        "title": "【当時物】週刊少年ジャンプ1986年26号",
+        "id": "2cb46bb1641396e3",
+        "title": "【中古】アクリルスタンド・アクリルパネル 美野妃眞理(舌を出す) 「ひまてん! アクリルスターブロックコレクション 第1弾」 NEXT WEEKLY SHONEN JUMPフェスグッズ",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m89942243283_1.jpg?1785335590",
-        "url": "https://jp.mercari.com/item/m89942243283",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2Jax6eaaacEXZAwneezWBw.webp@webp",
+        "url": "https://jp.mercari.com/shops/product/2Jax6ebZZdWDT2JhU4XaW7",
         "isNew": false
       },
       {
-        "id": "a8099aa4ff6267e8",
-        "title": "週刊少年ジャンプ 1996年51号",
+        "id": "aebf64a744c4e434",
+        "title": "【中古】アクリルスタンド・アクリルパネル 叶穂乃花(目閉じ) 「ひまてん! アクリルスターブロックコレクション 第1弾」 NEXT WEEKLY SHONEN JUMPフェスグッズ",
         "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m89778309296_1.jpg?1793725181",
-        "url": "https://jp.mercari.com/item/m89778309296",
-        "isNew": false
-      },
-      {
-        "id": "f8dae6331f5a15ff",
-        "title": "週刊少年ジャンプ 1997年 50号 ONE PIECE 表紙3回目 第16話",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m83384885045_1.jpg?1789973441",
-        "url": "https://jp.mercari.com/item/m83384885045",
+        "image": "https://assets.mercari-shops-static.com/-/small/plain/2Jax6eaaaV7hKWRvn4vk9M.webp@webp",
+        "url": "https://jp.mercari.com/shops/product/2Jax6ebZGD4VbmtfiCAs5B",
         "isNew": false
       },
       {
@@ -636,63 +1045,15 @@
         "image": "https://static.mercdn.net/thumb/item/webp/m54647994433_1.jpg?1796560962",
         "url": "https://jp.mercari.com/item/m54647994433",
         "isNew": false
-      },
-      {
-        "id": "50e9491f9c227e1a",
-        "title": "シュリンク付き　週刊少年ジャンプ 2026年2号×５冊",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m74271392088_1.jpg?1797255561",
-        "url": "https://jp.mercari.com/item/m74271392088",
-        "isNew": false
-      },
-      {
-        "id": "6aae85d2585bccfe",
-        "title": "週刊少年ジャンプ 50周年 アニバーサリー フィギュア 7種セット",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m94092263746_1.jpg?1795802309",
-        "url": "https://jp.mercari.com/item/m94092263746",
-        "isNew": false
-      },
-      {
-        "id": "a270047ef6e30fff",
-        "title": "週刊少年ジャンプ 2024年 No.28 6月22日号 (Weekly Shonen Jump 2024 No.28 Animal Signal)",
-        "price": "",
-        "image": "https://assets.mercari-shops-static.com/-/small/plain/2JVysjnpD8J92GLQayYqVr.jpg@webp",
-        "url": "https://jp.mercari.com/shops/product/2JVysnBQ3GsSBfFH6abrKn",
-        "isNew": false
-      },
-      {
-        "id": "2de2a25c79d45d00",
-        "title": "週刊少年ジャンプ 2026年30号 7月6日号 (Weekly Shonen Jump 2026 No.30 Kanon Master)",
-        "price": "",
-        "image": "https://assets.mercari-shops-static.com/-/small/plain/2JVyed6KiaADBibyMDVFFU.jpg@webp",
-        "url": "https://jp.mercari.com/shops/product/2JVyeehMs3s9nMop4MXS4o",
-        "isNew": false
-      },
-      {
-        "id": "5a17fa5bc27c52ce",
-        "title": "少年ジャンプ　2014 32My Hero Academia Chapter 1",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m68578508457_1.jpg?1796715238",
-        "url": "https://jp.mercari.com/item/m68578508457",
-        "isNew": false
-      },
-      {
-        "id": "8b21e81fceb877ec",
-        "title": "【新品未読】ジャンプ2021年3.4.5.6号ONE PIECE 1000話記念",
-        "price": "",
-        "image": "https://static.mercdn.net/thumb/item/webp/m34221865036_1.jpg?1795916070",
-        "url": "https://jp.mercari.com/item/m34221865036",
-        "isNew": false
       }
     ],
-    "newCount": 3,
+    "newCount": 8,
     "error": false
   },
   "mt-mrcnoupte5ne": {
     "label": "WSJ",
     "url": "https://auctions.yahoo.co.jp/search/search?va=shonen+jump&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=weekly+shonen+jump&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -700,7 +1061,7 @@
   "mt-mrcnzaga4i4m": {
     "label": "Gear 5 1st App",
     "url": "https://auctions.yahoo.co.jp/search/search?va=weekly+shonen+jump&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=weekly+shonen+jump+2022+17&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -708,7 +1069,7 @@
   "mt-mrbnued87gor": {
     "label": "Gear 5 1st Cover",
     "url": "https://auctions.yahoo.co.jp/search/search?va=weekly+shonen+jump+2022+17&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=weekly+shonen+jump+2022+42&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -716,7 +1077,7 @@
   "mt-mrcf258wnywj": {
     "label": "OP Chapter 100",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Shonen+Jump+1999+52-53&is_postage_mode=1&dest_pref_code=13&b=1&n=50&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Shonen+Jump+1999+37-38&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -724,7 +1085,7 @@
   "mt-mrcf0vjkb2jg": {
     "label": "Supernova 1st Apps",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Shonen+Jump+2008+22-23&is_postage_mode=1&dest_pref_code=13&b=1&n=50&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Shonen+Jump+2008+22-23&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -732,7 +1093,7 @@
   "mt-mrc9fmy7u1id": {
     "label": "Chopper 1st App",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Shonen+Jump&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Shonen+Jump+2000+23&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -740,7 +1101,7 @@
   "mt-mrcnyst1umyo": {
     "label": "Kuma 1st App",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Sh%C5%8Dnen+Jump+2000+14&is_postage_mode=1&dest_pref_code=13&b=1&n=50&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Sh%C5%8Dnen+Jump+2002+28&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -748,7 +1109,7 @@
   "mt-mrk2jw5rkrjo": {
     "label": "Brook 1st App",
     "url": "https://auctions.yahoo.co.jp/search/search?va=weekly+shonen+jump&is_postage_mode=1&dest_pref_code=13&b=1&n=50&s1=new&o1=d&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Shonen+Jump+2007+9&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -756,7 +1117,7 @@
   "mt-mrbnz87ef3em": {
     "label": "Kagurabachi Debut",
     "url": "https://auctions.yahoo.co.jp/search/search?va=Weekly+Sh%C5%8Dnen+Jump+Issue+2023+42&is_postage_mode=1&dest_pref_code=13&b=1&n=50&user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=Weekly+Sh%C5%8Dnen+Jump+2023+42&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
@@ -764,7 +1125,7 @@
   "mt-mrcf3iki8yk5": {
     "label": "Fool night",
     "url": "https://auctions.yahoo.co.jp/search/search?user_type=c&auccat=&tab_ex=commerce&ei=utf-8&aq=-1&oq=&sc_i=&p=%E3%83%95%E3%83%BC%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%88&x=0&y=0",
-    "lastChecked": "2026-12-26T02:57:02.190845+00:00",
+    "lastChecked": "2026-12-26T09:19:32.738182+00:00",
     "items": [],
     "newCount": 0,
     "error": true
